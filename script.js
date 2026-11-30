@@ -18,10 +18,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. OS Auto-Detection & Hero Download Switcher
     const platforms = {
         windows: {
-            href: 'downloads/sendsnap-windows-x64.zip',
-            download: 'sendsnap-windows-x64.zip',
+            href: 'downloads/SendSnap-Setup-x64.exe',
+            download: 'SendSnap-Setup-x64.exe',
             title: 'Download for Windows x64',
-            sub: '.ZIP · 44.4 MB',
+            sub: 'Installer (.EXE) · 31.4 MB',
             cls: 'btn btn-primary btn-lg',
         },
         linux: {
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
         android: {
             href: 'https://play.google.com/store/apps/details?id=com.the356company.sendsnap',
             download: null,
-            title: 'Google Play (Early Access)',
+            title: 'Get on Google Play',
             sub: 'Android 7.0+',
             cls: 'btn btn-receive btn-lg',
         },
