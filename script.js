@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
             href: 'downloads/SendSnap-x86_64.AppImage',
             download: 'SendSnap-x86_64.AppImage',
             title: 'Download for Linux x64',
-            sub: 'AppImage · 43.0 MB',
+            sub: 'AppImage · 41.1 MB',
             cls: 'btn btn-primary btn-lg',
         },
         android: {
