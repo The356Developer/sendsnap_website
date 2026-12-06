@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
             href: 'downloads/SendSnap-Setup-x64.exe',
             download: 'SendSnap-Setup-x64.exe',
             title: 'Download for Windows x64',
-            sub: 'Installer (.EXE) · 31.4 MB',
+            sub: 'Installer (.EXE) · 31.6 MB',
             cls: 'btn btn-primary btn-lg',
         },
         linux: {
