@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. OS Auto-Detection & Hero Download Switcher
     const platforms = {
         windows: {
-            href: 'downloads/SendSnap-Setup-x64.exe?v=2.2.19',
+            href: 'downloads/SendSnap-Setup-x64.exe?v=2.2.20',
             download: 'SendSnap-Setup-x64.exe',
             title: 'Download for Windows x64',
             sub: 'Installer (.EXE) · 31.6 MB',
